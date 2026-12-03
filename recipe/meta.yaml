@@ -18,12 +18,14 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - poetry-core
+    - hatchling
     - pip
   run:
     - python >={{ python_min }}
-    - aeventkit >=2.1.0,<3.0.0
-    - nest-asyncio
+    - aeventkit >=3.0.1,<4.0.0
+    - anest-asyncio >=2.0.0,<3.0.0
+    - protobuf >=7.36.2,<8.0.0
+    - typing_extensions >=4.16.0
     - python-tzdata >=2025.2
 
 test:
