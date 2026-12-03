@@ -1,14 +1,14 @@
 {% set python_min = "3.11" %}
 {% set name = "ib_async" %}
-{% set version = "2.2.0" %}
+{% set version = "3.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ib_async-{{ version }}.tar.gz
-  sha256: d5d172dffeadf1cae987360872ae43cd0a976f08843051b2d2a533111fb61515
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ib_async-{{ version }}.tar.gz
+  sha256: b26ac287d4be1e6b759921e1f392e126953cac91a8b6f6068b4068f04d4919dc
 
 build:
   noarch: python
