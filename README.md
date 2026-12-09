@@ -14,7 +14,6 @@ Documentation: https://ib-api-reloaded.github.io/ib_async
 The goal of the ib_async library is to make working with the Trader Workstation API
 from Interactive Brokers as easy as possible.
 
-
 Current build status
 ====================
 
@@ -194,5 +193,6 @@ Feedstock Maintainers
 =====================
 
 * [@AlphaSierraHotel](https://github.com/AlphaSierraHotel/)
+* [@MementoRC](https://github.com/MementoRC/)
 * [@sanurielf](https://github.com/sanurielf/)
 
