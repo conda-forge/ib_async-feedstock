@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.11"
   name: ib_async
-  version: "3.0.0"
+  version: "3.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/ib_async-${{ version }}.tar.gz
-  sha256: b26ac287d4be1e6b759921e1f392e126953cac91a8b6f6068b4068f04d4919dc
+  sha256: 3d8027356d95f6a442ba78967c466aa23b9f19a2d3e455bf400a219ff689fcb4
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
